@@ -12,9 +12,9 @@ Please [create a new PR](https://docs.github.com/en/pull-requests/collaborating-
 
 Please do not use an LLM/AI to write PR descriptions for you. LLMs generate walls of verbose, unreadable text which have no distilled insight. AI generated PR descriptions will be ignored. If the problem you are solving is complex, you can add commentary and detail as an appendix, but don't lead with it. All Pull requests are expected to use the pull request template.
 
-### 2. Prefix your commits with a commit type
+### 2. Prefix your commit message with a commit type
 
-Use these prefixes on commits, they will be used to generate change logs on release.
+Use these prefixes on commits messages, they will be used to generate change logs on release.
 
 - `fix: `  or `fix(foo): `**_must_** be used if the commit **_fixes_** a known issue or if **_fixes_** a bug.
 - `feat: ` or `feat(foo): ` **_must_** be used for the commit that introduces a new feature.
@@ -26,6 +26,7 @@ Use these prefixes on commits, they will be used to generate change logs on rele
 - `i18n: (LANG)` **_must_** be used for standalone translation corrections. Replace LANG with the iso639 language name (example: en, zh_CN, ru, it). Only change one language with any commit. **_do not use_** if the source string is changing only use if a translation is being updated without new source strings changing.
 - `chore: ` or `chore(foo): `**_must_** be used when removed unused code or renaming a file.
 - In addition to one of the above types You SHOULD also add a footer with `BREAKING CHANGES:...` if your commit breaks things.
+- Do not add co-author tags for LLM models.
 
 #### Example of a good commit message
 ```
