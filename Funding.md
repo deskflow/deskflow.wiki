@@ -1,6 +1,6 @@
 # How money is spent
 
-Funding is tracked on the [public ledger](https://deskflow.github.io/funding/). Anyone employed by Synergy, are not paid out of it. It can only be spent on paying Deskflow contributors, infrastructure (code signing certificates, Apple Developer Program, CI, etc), sponsoring other upstream project, fees (payment and transfer charges, etc). Any other spend needs a public issue and agreement first.
+Funding is tracked on the [public ledger](https://deskflow.github.io/funding/). Synergy or anyone employed by Synergy, are not paid out of it. It can only be spent on paying Deskflow contributors, infrastructure (code signing certificates, Apple Developer Program, CI, etc), sponsoring other upstream project, fees (payment and transfer charges, etc). Any other spend needs a public issue and agreement first.
 
 # Sponsor Deskflow
 
