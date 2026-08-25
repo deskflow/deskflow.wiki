@@ -1,4 +1,4 @@
-# Sponsor Deskflow
+# Donate to Deskflow
 
 To donate, use our [GitHub Sponsors](https://github.com/sponsors/deskflow) page.
 
