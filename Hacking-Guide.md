@@ -128,3 +128,7 @@ Code should be self-documenting. In the cases where we cannot make code self-doc
 Comments "rot" over time; they drift away from the original intent of the code and become misleading.
 
 We have recently seen a rise in code comments because of AI. This is because AI training data is based on "hello world" projects (e.g. written for or by students) who need to 'explain their working'. This has no place in professional code and littering code with comments actually makes code harder to understand.
+
+### 9. Make sure your PR is Ready for review
+
+We do not review "Draft" prs. When your pr is ready for review it must be marked ready to review . Once review has happened and if there are review comments a maintainer will re draft your PR. After you have resolve the review comments (by appending to your existing commits) you can mark the PR ready for review again and we will re look at it. 
