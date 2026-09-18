@@ -75,7 +75,11 @@ If you are facing issues when trying to install deskflow (or deskflow-dev) from 
 
 # macOS: Not working after upgrade
 
-If you have manually installed you may need to reset the quarantine for the app: `xattr -c <pathof>/Deskflow.app`
+If you have manually installed you may need to reset the quarantine for the app
+
+```
+xattr -c <pathof>/Deskflow.app
+```
 
 Accessibility and Input Monitoring settings on macOS need to be removed and re-added sometimes when upgrading. If you are unable to remove the permission, make sure the application is not installed and restart the machine. Rebooting seems to remove no longer installed applications from the permissions. After you have removed the application the app should prompt when run and add itself correctly this time.
 
