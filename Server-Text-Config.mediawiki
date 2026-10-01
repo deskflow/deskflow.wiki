@@ -4,6 +4,7 @@ Needing to deal with text-based configuration files directly can be avoided by u
 
 When a text-based configuration file is needed you can specify it on the command-line using the <code>--config</code> option. Example:
 
+Much of this file is now merged with the general config in 1.27.0 check the in app help for more details on the config
 <pre>
  deskflow-core --config /path/to/deskflow-server.conf
 </pre>
