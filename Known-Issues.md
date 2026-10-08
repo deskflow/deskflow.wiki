@@ -21,4 +21,4 @@ Make sure that Deskflow has `Input Monitoring` access. If you have recently upda
 
 ### Barrier Clients
 
-1. Deskflow 1.25+ may cause barrier clients to crash when holding keys [#9101](https://github.com/deskflow/deskflow/issues/9101)
+1. Deskflow 1.25 & 1.26.0 may cause barrier clients to crash when holding keys [#9101](https://github.com/deskflow/deskflow/issues/9101)
