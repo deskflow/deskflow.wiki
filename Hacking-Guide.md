@@ -3,7 +3,7 @@
 > We do no participate in gittensor, PRs will be redone or closed. <br/>
 > Being dishonest about AI use in contributions will result in a ban from the project. <br/>
 > All PRs are REQUIRED to use [Our Pull Request Template](https://github.com/deskflow/deskflow/blob/master/.github/pull_request_template.md) any PR not using the template will be closed.
-
+> Do not use AI to write the PR description.
 ## Comitting & PRs
 
 Please [create a new PR](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request) (pull request) if you want to make a change.
@@ -14,7 +14,7 @@ Do not commit code you do not understand and / or can not explain to others why 
 
 ### 1. Keep PR descriptions short and don't write with AI
 
-Please do not use an LLM/AI to write PR descriptions for you. LLMs generate walls of verbose, unreadable text which have no distilled insight. AI generated PR descriptions will be ignored. If the problem you are solving is complex, you can add commentary and detail as an appendix, but don't lead with it. All Pull requests are expected to use the pull request template.
+Do not use an LLM/AI to write PR descriptions for you. LLMs generate walls of verbose, unreadable text which have no distilled insight. AI generated PR descriptions will be ignored. If the problem you are solving is complex, you can add commentary and detail as an appendix, but don't lead with it. All Pull requests are expected to use the pull request template.
 
 ### 2. Prefix your commit message with a commit type
 
