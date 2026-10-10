@@ -5,6 +5,10 @@
 > [!Note] 
 > When providing version information always use the copy button on the about dialog.<br/>
 > This will include the version as well as the OS Type OS Version, Processor Architecture, and session type
+
+> [!Note] 
+> When reporting you MUST use one of our issue template. Issues not using a template will be closed
+
  
 ### If You have Found an issue not fixed by continuous
 
