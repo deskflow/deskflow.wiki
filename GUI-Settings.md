@@ -360,3 +360,90 @@ rm -rf ~/.config/Synergy/
 rm -rf ~/.config/Symless/
 rm -rf ~/.synergy/
 ```
+
+
+## Migrating to 1.27.0 settings.
+
+The following used to be in the `options` section of deskflow-server.conf  to the `[server]` section of Deskflow.conf
+
+```
+section: options
+    protocol = barrier
+    heartbeat = 500
+    switchDelay = 250
+    switchDoubleTap = 250
+    relativeMouseMoves = false
+    clipboardSharing = true
+    clipboardSharingSize = 3192
+    win32KeepForeground=false
+end
+```
+
+for the options section we have not moved any action or hotkey tags these remain in the options section of your server config.
+
+the new format for options looks like this in Deskflow.conf
+``` 
+[server]
+defaultLockToComputerState=false
+disableLockToComputer=false
+enableClipboard=true
+enableHeartbeat=false
+enableSwitchDelay=false
+enableSwitchDoubleTap=false
+heartbeat=5000
+protocol=barrier
+relativeMouseMoves=false
+switchDelay=250
+switchDoubleTap=250
+win32KeepForeground=false
+```
+ - `switchCorners` and `switchCornerSize` have been moved to per computer setting
+
+
+The screens section has been removed also and added to the general config for each computer you have you will make a new section like 
+
+```
+[computer_null]
+aliases=name1,name2
+halfDuplexCapsLock=false
+halfDuplexNumLock=false
+halfDuplexScrollLock=false
+modifierAlt=alt
+modifierAltGr=altgr
+modifierCtrl=ctrl
+modifierMeta=meta
+modifierShift=shift
+modifierSuper=super
+name=null
+switchCornerBottomLeft=false
+switchCornerBottomRight=false
+switchCornerSize=0
+switchCornerTopLeft=false
+switchCornerTopRight=false
+xtestIsXineramaUnaware=false
+```
+
+the name for each computer should also be in the Internal config where they show up in the grid example 
+```
+[internalConfig]
+screens\1\name=
+screens\10\name=machineA
+screens\11\name=
+screens\12\name=
+screens\13\name=
+screens\14\name=
+screens\15\name=
+screens\2\name=
+screens\3\name=
+screens\4\name=
+screens\5\name=
+screens\6\name=
+screens\7\name=machineB
+screens\8\name=machine_server
+screens\9\name=null
+screens\size=15
+```
+
+You can see what the new options are in deskflow 1.27.0's help 
+
+hopefully this helps you get migrated if for some reason the auto migration fails
