@@ -6,8 +6,8 @@ There are many ways to contribute to the Deskflow project.
 > We do no participate in gittensor, PRs will be redone or closed. <br/>
 > Being dishonest about AI use in contributions will result in a ban from the project. <br/>
 > All PRs are REQUIRED to use [Our Pull Request Template](https://github.com/deskflow/deskflow/blob/master/.github/pull_request_template.md) any PR not using the template will be closed. <br />
-> ISSUES are REQUIRED to use one of our issue templates if they do not they will be closed
-> Using AI to make Prs or Report Issues is forbidden all community interaction MUST be written by a human.
+> ISSUES are REQUIRED to use one of our issue templates if they do not they will be closed <br />
+> Using AI to make PR descriptions or Report Issues is forbidden all community interaction MUST be written by a human. <br />
 # Getting started
 
 Deskflow is an open source project, so we welcome contributions. You may work any an Issues you want to. We do not assign issues to non members so please do not ask to be assigned an issue before working on it. If an issue you want to work on is assigned to someone you should ask them if they are still working on it before working on your own fix.
