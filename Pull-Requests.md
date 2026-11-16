@@ -2,9 +2,10 @@ Rules for reviewing, creating, or modifying a pull request.
 
 See also: [[Hacking Guide]]
 
-### 1. Use 'Draft' mode until your PR is ready to land
+### 1. How we use 'Draft' mode
 
-Open PRs will be landed if approved. If the PR is not yet ready to land (e.g. blocked by another PR or WIP) then use draft mode to signal to others that the PR is not yet ready to land.
+- Any Pr that is Not ready to be reviewed should be a draft
+- If a PR is reviewed and has requested changes it will be set back to draft. In this case the PR author is expected to mark the PR Ready for review again when they have addressed the review issues.
 
 ### 2. Use 'Blocked by' at the top to indicate blockers
 
